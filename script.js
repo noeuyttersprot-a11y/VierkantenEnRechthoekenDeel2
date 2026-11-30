@@ -1,9 +1,9 @@
 $(".vierkant").click(function() {
-    $("w3-red").hide();
-})
+    $(this).hide();
+});
 $(".vierkant").dblclick(function() {
     $(this).removeClass("w3-blue").addClass("w3-pink");
-})
+});
 $("#showAll").click(function() { // een click-event voor #showAll
     $(".vierkant").show(); // alle element met .vierkant worden zichtbaar
 });

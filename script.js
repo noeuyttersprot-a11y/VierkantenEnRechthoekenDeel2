@@ -2,7 +2,7 @@ $(".vierkant").click(function() {
     $(this).hide("w3-red");
 })
 $(".vierkant").dblclick(function() {
-    $(this).hide("w3-blue");
+    $(this).removeClass("w3-blue").addClass("w3-pink");
 })
 $("#showAll").click(function() { // een click-event voor #showAll
     $(".vierkant").show(); // alle element met .vierkant worden zichtbaar

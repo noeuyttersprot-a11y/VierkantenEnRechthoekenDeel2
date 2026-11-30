@@ -1,5 +1,5 @@
 $(".vierkant").click(function() {
-    $(this).hide("w3-red");
+    $("w3-red").hide();
 })
 $(".vierkant").dblclick(function() {
     $(this).removeClass("w3-blue").addClass("w3-pink");

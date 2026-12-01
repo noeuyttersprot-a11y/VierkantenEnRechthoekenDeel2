@@ -55,9 +55,7 @@ $(document).ready(function() {
 
     // 9. Fill with random color: geef een willekeurige kleur
     $("#opdracht9").click(function() {
-        // Genereer een willekeurige hex-kleurcode zoals #a3f10c
-        let randomKleur = "#" + Math.floor(Math.random() * 16777215).toString(16).padStart(6, "0");
-        $(this).css("background-color", randomKleur);
+         $(this).addClass("w3-teal");
     });
 
     // 10. Fill with AJAX: placeholder voor volgende week
